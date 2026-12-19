@@ -2,16 +2,16 @@
 /**
  * Propsání adresy salonu do nastavení WooCommerce.
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Integrations;
+namespace Vvoleman\Core\Integrations;
 
-use AnnaLou\Core\Contracts\Hookable;
-use AnnaLou\Core\Contracts\SiteInfoProvider;
-use AnnaLou\Core\OptionSiteInfoRepository;
+use Vvoleman\Core\Contracts\Hookable;
+use Vvoleman\Core\Contracts\SiteInfoProvider;
+use Vvoleman\Core\OptionSiteInfoRepository;
 
 /**
  * Woo adresu obchodu používá v e-mailech, fakturách a v administraci.

@@ -2,14 +2,14 @@
 /**
  * Registrace bloků pluginu z build/blocks (údaje salonu a ceny masáží).
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Blocks;
+namespace Vvoleman\Core\Blocks;
 
-use AnnaLou\Core\Contracts\Hookable;
+use Vvoleman\Core\Contracts\Hookable;
 
 final readonly class BlockTypes implements Hookable {
 

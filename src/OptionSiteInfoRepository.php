@@ -1,23 +1,23 @@
 <?php
 /**
- * Údaje salonu uložené v option `annalou_site` (s výchozími hodnotami ze Schema).
+ * Údaje salonu uložené v option `vvoleman_core_site_info` (s výchozími hodnotami ze Schema).
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core;
+namespace Vvoleman\Core;
 
-use AnnaLou\Core\Contracts\SiteInfoProvider;
-use AnnaLou\Core\Domain\FieldType;
-use AnnaLou\Core\Domain\OpeningHours;
-use AnnaLou\Core\Domain\Schema;
-use AnnaLou\Core\Domain\SiteInfo;
+use Vvoleman\Core\Contracts\SiteInfoProvider;
+use Vvoleman\Core\Domain\FieldType;
+use Vvoleman\Core\Domain\OpeningHours;
+use Vvoleman\Core\Domain\Schema;
+use Vvoleman\Core\Domain\SiteInfo;
 
 final readonly class OptionSiteInfoRepository implements SiteInfoProvider {
 
-	public const OPTION = 'annalou_site';
+	public const OPTION = 'vvoleman_core_site_info';
 
 	public function __construct( private Schema $schema ) {}
 

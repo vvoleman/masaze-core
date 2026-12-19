@@ -2,12 +2,12 @@
 /**
  * Služba, která se napojuje na hooky WordPressu.
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Contracts;
+namespace Vvoleman\Core\Contracts;
 
 interface Hookable {
 

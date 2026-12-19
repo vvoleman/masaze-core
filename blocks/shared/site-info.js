@@ -1,19 +1,19 @@
 import { registerBlockBindingsSource } from '@wordpress/blocks';
 import { __ } from '@wordpress/i18n';
 
-const data = window.annalouSiteInfo || { labels: {}, values: {}, settings: '' };
+const data = window.vvolemanCoreSiteInfo || { labels: {}, values: {}, settings: '' };
 
 /**
- * Zdroj „Údaje salonu“ pro Block Bindings v editoru (hodnoty jen ke čtení,
- * mění se ve Nastavení → Údaje salonu). Na frontendu je dosazuje PHP.
+ * Zdroj „Údaje provozovny“ pro Block Bindings v editoru (hodnoty jen ke čtení,
+ * mění se v Nastavení → Údaje provozovny). Na frontendu je dosazuje PHP.
  */
 export function registerSiteInfoSource() {
 	if ( typeof registerBlockBindingsSource !== 'function' ) {
 		return;
 	}
 	registerBlockBindingsSource( {
-		name: 'annalou/site-info',
-		label: __( 'Údaje salonu', 'annalou-core' ),
+		name: 'vvoleman-core/site-info',
+		label: __( 'Site info', 'vvoleman-core' ),
 		usesContext: [],
 		getValues( { bindings } ) {
 			const values = {};

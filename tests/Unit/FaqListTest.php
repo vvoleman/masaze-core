@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Tests\Unit;
+namespace Vvoleman\Core\Tests\Unit;
 
-use AnnaLou\Core\Domain\Faq\FaqItem;
-use AnnaLou\Core\Domain\Faq\FaqList;
-use AnnaLou\Core\Faq\FaqRepository;
+use Vvoleman\Core\Domain\Faq\FaqItem;
+use Vvoleman\Core\Domain\Faq\FaqList;
+use Vvoleman\Core\Faq\FaqRepository;
 use PHPUnit\Framework\TestCase;
 
 final class FaqListTest extends TestCase {

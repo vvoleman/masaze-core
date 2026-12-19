@@ -2,84 +2,84 @@
 /**
  * Kontaktní údaje.
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  *
  * @var array<string, mixed> $attributes
  */
 
 declare(strict_types=1);
 
-use function AnnaLou\Core\site_info;
+use function Vvoleman\Core\site_info;
 
 defined( 'ABSPATH' ) || exit;
 
-$annalou_core_info = site_info();
+$vvoleman_core_info = site_info();
 
-$annalou_core_detailed = ( $attributes['layout'] ?? 'compact' ) === 'detailed';
-$annalou_core_tel      = $annalou_core_info->get( 'phone_href' );
-$annalou_core_mail     = $annalou_core_info->get( 'email' );
-$annalou_core_note     = $annalou_core_info->get( 'address_note' );
-$annalou_core_wrapper  = get_block_wrapper_attributes( array( 'class' => 'annalou-contact is-layout-' . ( $annalou_core_detailed ? 'detailed' : 'compact' ) ) );
+$vvoleman_core_detailed = ( $attributes['layout'] ?? 'compact' ) === 'detailed';
+$vvoleman_core_tel      = $vvoleman_core_info->get( 'phone_href' );
+$vvoleman_core_mail     = $vvoleman_core_info->get( 'email' );
+$vvoleman_core_note     = $vvoleman_core_info->get( 'address_note' );
+$vvoleman_core_wrapper  = get_block_wrapper_attributes( array( 'class' => 'vc-contact is-layout-' . ( $vvoleman_core_detailed ? 'detailed' : 'compact' ) ) );
 ?>
-<?php if ( ! $annalou_core_detailed ) : ?>
-<div <?php echo $annalou_core_wrapper; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escapováno jádrem. ?>>
-	<p class="annalou-contact__address">
-		<?php echo esc_html( $annalou_core_info->get( 'address' ) ); ?>
-		<?php if ( '' !== $annalou_core_note ) : ?>
-			<br><?php echo esc_html( $annalou_core_note ); ?>
+<?php if ( ! $vvoleman_core_detailed ) : ?>
+<div <?php echo $vvoleman_core_wrapper; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escapováno jádrem. ?>>
+	<p class="vc-contact__address">
+		<?php echo esc_html( $vvoleman_core_info->get( 'address' ) ); ?>
+		<?php if ( '' !== $vvoleman_core_note ) : ?>
+			<br><?php echo esc_html( $vvoleman_core_note ); ?>
 		<?php endif; ?>
 	</p>
-	<?php if ( '' !== $annalou_core_tel ) : ?>
-		<p class="annalou-contact__phone"><a href="<?php echo esc_url( $annalou_core_tel ); ?>"><?php echo esc_html( $annalou_core_info->get( 'phone' ) ); ?></a></p>
+	<?php if ( '' !== $vvoleman_core_tel ) : ?>
+		<p class="vc-contact__phone"><a href="<?php echo esc_url( $vvoleman_core_tel ); ?>"><?php echo esc_html( $vvoleman_core_info->get( 'phone' ) ); ?></a></p>
 	<?php endif; ?>
-	<?php if ( '' !== $annalou_core_mail ) : ?>
-		<p class="annalou-contact__email"><a href="<?php echo esc_url( 'mailto:' . $annalou_core_mail ); ?>"><?php echo esc_html( $annalou_core_mail ); ?></a></p>
+	<?php if ( '' !== $vvoleman_core_mail ) : ?>
+		<p class="vc-contact__email"><a href="<?php echo esc_url( 'mailto:' . $vvoleman_core_mail ); ?>"><?php echo esc_html( $vvoleman_core_mail ); ?></a></p>
 	<?php endif; ?>
 </div>
 <?php else : ?>
-<div <?php echo $annalou_core_wrapper; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escapováno jádrem. ?>>
-	<div class="annalou-contact__item">
-		<span class="annalou-tag"><?php esc_html_e( 'Adresa', 'annalou-core' ); ?></span>
-		<p class="annalou-contact__lead"><?php echo nl2br( esc_html( $annalou_core_info->get( 'address_full' ) ) ); ?></p>
-		<?php if ( '' !== $annalou_core_note ) : ?>
-			<p class="annalou-contact__muted"><?php echo esc_html( $annalou_core_note ); ?></p>
+<div <?php echo $vvoleman_core_wrapper; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escapováno jádrem. ?>>
+	<div class="vc-contact__item">
+		<span class="vc-contact__label"><?php esc_html_e( 'Address', 'vvoleman-core' ); ?></span>
+		<p class="vc-contact__lead"><?php echo nl2br( esc_html( $vvoleman_core_info->get( 'address_full' ) ) ); ?></p>
+		<?php if ( '' !== $vvoleman_core_note ) : ?>
+			<p class="vc-contact__muted"><?php echo esc_html( $vvoleman_core_note ); ?></p>
 		<?php endif; ?>
 	</div>
-	<div class="annalou-contact__item">
-		<span class="annalou-tag"><?php esc_html_e( 'Telefon a e-mail', 'annalou-core' ); ?></span>
+	<div class="vc-contact__item">
+		<span class="vc-contact__label"><?php esc_html_e( 'Phone and email', 'vvoleman-core' ); ?></span>
 		<p>
-			<?php if ( '' !== $annalou_core_tel ) : ?>
-				<a class="annalou-contact__phone-big" href="<?php echo esc_url( $annalou_core_tel ); ?>"><?php echo esc_html( $annalou_core_info->get( 'phone' ) ); ?></a><br>
+			<?php if ( '' !== $vvoleman_core_tel ) : ?>
+				<a class="vc-contact__phone-big" href="<?php echo esc_url( $vvoleman_core_tel ); ?>"><?php echo esc_html( $vvoleman_core_info->get( 'phone' ) ); ?></a><br>
 			<?php endif; ?>
-			<?php if ( '' !== $annalou_core_mail ) : ?>
-				<a href="<?php echo esc_url( 'mailto:' . $annalou_core_mail ); ?>"><?php echo esc_html( $annalou_core_mail ); ?></a>
+			<?php if ( '' !== $vvoleman_core_mail ) : ?>
+				<a href="<?php echo esc_url( 'mailto:' . $vvoleman_core_mail ); ?>"><?php echo esc_html( $vvoleman_core_mail ); ?></a>
 			<?php endif; ?>
 		</p>
-		<?php if ( '' !== $annalou_core_info->get( 'phone_note' ) ) : ?>
-			<p class="annalou-contact__muted has-small-font-size"><?php echo esc_html( $annalou_core_info->get( 'phone_note' ) ); ?></p>
+		<?php if ( '' !== $vvoleman_core_info->get( 'phone_note' ) ) : ?>
+			<p class="vc-contact__muted has-small-font-size"><?php echo esc_html( $vvoleman_core_info->get( 'phone_note' ) ); ?></p>
 		<?php endif; ?>
 	</div>
-	<?php if ( ! $annalou_core_info->hours->is_empty() ) : ?>
-		<div class="annalou-contact__item">
-			<span class="annalou-tag"><?php esc_html_e( 'Otevírací doba', 'annalou-core' ); ?></span>
-			<table class="annalou-contact__hours">
-				<?php foreach ( $annalou_core_info->hours as $annalou_core_row ) : ?>
-					<tr><th scope="row"><?php echo esc_html( $annalou_core_row->days ); ?></th><td><?php echo esc_html( $annalou_core_row->time ); ?></td></tr>
+	<?php if ( ! $vvoleman_core_info->hours->is_empty() ) : ?>
+		<div class="vc-contact__item">
+			<span class="vc-contact__label"><?php esc_html_e( 'Opening hours', 'vvoleman-core' ); ?></span>
+			<table class="vc-contact__hours">
+				<?php foreach ( $vvoleman_core_info->hours as $vvoleman_core_row ) : ?>
+					<tr><th scope="row"><?php echo esc_html( $vvoleman_core_row->days ); ?></th><td><?php echo esc_html( $vvoleman_core_row->time ); ?></td></tr>
 				<?php endforeach; ?>
 			</table>
 		</div>
 	<?php endif; ?>
-	<div class="annalou-contact__actions">
-		<?php if ( '' !== $annalou_core_info->get( 'booking_url' ) ) : ?>
-			<a class="annalou-btn" href="<?php echo esc_url( $annalou_core_info->get( 'booking_url' ) ); ?>"><?php esc_html_e( 'Rezervovat online', 'annalou-core' ); ?></a>
+	<div class="vc-contact__actions">
+		<?php if ( '' !== $vvoleman_core_info->get( 'booking_url' ) ) : ?>
+			<a class="vc-contact__button" href="<?php echo esc_url( $vvoleman_core_info->get( 'booking_url' ) ); ?>"><?php esc_html_e( 'Book online', 'vvoleman-core' ); ?></a>
 		<?php endif; ?>
-		<a class="annalou-btn is-outline" href="<?php echo esc_url( $annalou_core_info->get( 'map_url' ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Navigovat', 'annalou-core' ); ?></a>
+		<a class="vc-contact__button is-outline" href="<?php echo esc_url( $vvoleman_core_info->get( 'map_url' ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Directions', 'vvoleman-core' ); ?></a>
 	</div>
 	<?php
-	$annalou_core_operator = implode( ', ', array_filter( array( $annalou_core_info->get( 'operator' ), '' !== $annalou_core_info->get( 'ico' ) ? 'IČO ' . $annalou_core_info->get( 'ico' ) : '' ) ) );
-	if ( '' !== $annalou_core_operator ) :
+	$vvoleman_core_operator = implode( ', ', array_filter( array( $vvoleman_core_info->get( 'operator' ), '' !== $vvoleman_core_info->get( 'ico' ) ? 'IČO ' . $vvoleman_core_info->get( 'ico' ) : '' ) ) );
+	if ( '' !== $vvoleman_core_operator ) :
 		?>
-		<p class="annalou-contact__operator"><?php echo esc_html( sprintf( /* translators: %s: jméno a IČO */ __( 'Provozovatel: %s', 'annalou-core' ), $annalou_core_operator ) ); ?></p>
+		<p class="vc-contact__operator"><?php echo esc_html( sprintf( /* translators: %s: jméno a IČO */ __( 'Operator: %s', 'vvoleman-core' ), $vvoleman_core_operator ) ); ?></p>
 	<?php endif; ?>
 </div>
 <?php endif; ?>

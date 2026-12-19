@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Tests\Unit;
+namespace Vvoleman\Core\Tests\Unit;
 
-use AnnaLou\Core\Domain\Sanitizer;
-use AnnaLou\Core\Domain\Schema;
+use Vvoleman\Core\Domain\Sanitizer;
+use Vvoleman\Core\Domain\Schema;
 use PHPUnit\Framework\TestCase;
 
 final class SanitizerTest extends TestCase {

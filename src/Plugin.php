@@ -2,28 +2,29 @@
 /**
  * Composition root: sestaví služby a napojí je na WordPress.
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core;
+namespace Vvoleman\Core;
 
-use AnnaLou\Core\Admin\FaqEditor;
-use AnnaLou\Core\Admin\SettingsPage;
-use AnnaLou\Core\Blocks\BindingsSource;
-use AnnaLou\Core\Blocks\BlockTypes;
-use AnnaLou\Core\Contracts\Hookable;
-use AnnaLou\Core\Contracts\ServicePricesProvider;
-use AnnaLou\Core\Contracts\SiteInfoProvider;
-use AnnaLou\Core\Domain\Sanitizer;
-use AnnaLou\Core\Domain\Schema;
-use AnnaLou\Core\Faq\FaqRepository;
-use AnnaLou\Core\Faq\ProductFaq;
-use AnnaLou\Core\Integrations\EmailPlaceholders;
-use AnnaLou\Core\Integrations\VouchersBridge;
-use AnnaLou\Core\Integrations\WooServicePrices;
-use AnnaLou\Core\Integrations\WooStoreAddress;
+use Vvoleman\Core\Admin\FaqEditor;
+use Vvoleman\Core\Admin\SettingsPage;
+use Vvoleman\Core\Blocks\BindingsSource;
+use Vvoleman\Core\Blocks\BlockTypes;
+use Vvoleman\Core\Contracts\Hookable;
+use Vvoleman\Core\Contracts\ServicePricesProvider;
+use Vvoleman\Core\Contracts\SiteInfoProvider;
+use Vvoleman\Core\Domain\Sanitizer;
+use Vvoleman\Core\Domain\Schema;
+use Vvoleman\Core\Faq\FaqRepository;
+use Vvoleman\Core\Faq\ProductFaq;
+use Vvoleman\Core\I18n\Translations;
+use Vvoleman\Core\Integrations\EmailPlaceholders;
+use Vvoleman\Core\Integrations\VouchersBridge;
+use Vvoleman\Core\Integrations\WooServicePrices;
+use Vvoleman\Core\Integrations\WooStoreAddress;
 use LogicException;
 
 final class Plugin {
@@ -63,6 +64,7 @@ final class Plugin {
 			new WooServicePrices(),
 			new ProductFaq( $faq, $site_info ),
 			array(
+				new Translations( dirname( $file ) . '/languages', dirname( plugin_basename( $file ) ) . '/languages' ),
 				new SettingsPage( $schema, $site_info, new Sanitizer( $schema ), plugin_basename( $file ) ),
 				new BindingsSource( $schema, $site_info, $version ),
 				new BlockTypes( dirname( $file ) . '/build/blocks' ),
@@ -80,6 +82,6 @@ final class Plugin {
 	}
 
 	public static function instance(): self {
-		return self::$instance ?? throw new LogicException( 'Plugin annalou-core ještě není spuštěný.' );
+		return self::$instance ?? throw new LogicException( 'Plugin vvoleman-core ještě není spuštěný.' );
 	}
 }

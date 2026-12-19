@@ -13,11 +13,11 @@ registerBlockType( metadata.name, {
 				{ ...props }
 				controls={
 					<SelectControl
-						label={ __( 'Vzhled', 'annalou-core' ) }
+						label={ __( 'Style', 'vvoleman-core' ) }
 						value={ attributes.layout }
 						options={ [
-							{ label: __( 'Kompaktně (patička)', 'annalou-core' ), value: 'compact' },
-							{ label: __( 'Podrobně (stránka Kontakt)', 'annalou-core' ), value: 'detailed' },
+							{ label: __( 'Compact (footer)', 'vvoleman-core' ), value: 'compact' },
+							{ label: __( 'Detailed (contact page)', 'vvoleman-core' ), value: 'detailed' },
 						] }
 						onChange={ ( layout ) => setAttributes( { layout } ) }
 						__nextHasNoMarginBottom

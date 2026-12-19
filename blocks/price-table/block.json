@@ -1,13 +1,13 @@
 {
 	"$schema": "https://schemas.wp.org/trunk/block.json",
 	"apiVersion": 3,
-	"name": "annalou/price-table",
-	"title": "Ceník z produktů",
+	"name": "vvoleman-core/price-table",
+	"title": "Price list from products",
 	"category": "woocommerce",
 	"icon": "editor-table",
-	"description": "Tabulka cen masáží podle délky. Čte produkty WooCommerce z vybrané kategorie, takže se ceny píšou jen u produktů.",
-	"keywords": [ "ceník", "ceny", "masáže" ],
-	"textdomain": "annalou-core",
+	"description": "Table of prices by duration. Reads WooCommerce products from the chosen category, so prices are entered only on products.",
+	"keywords": [ "price list", "prices", "services" ],
+	"textdomain": "vvoleman-core",
 	"attributes": {
 		"category": { "type": "string", "default": "masaze" },
 		"linkToProduct": { "type": "boolean", "default": true }

@@ -2,19 +2,19 @@
 /**
  * Tenké veřejné API pro šablony a jiné pluginy.
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core;
+namespace Vvoleman\Core;
 
-use AnnaLou\Core\Contracts\ServicePricesProvider;
-use AnnaLou\Core\Domain\Faq\FaqList;
-use AnnaLou\Core\Domain\SiteInfo;
+use Vvoleman\Core\Contracts\ServicePricesProvider;
+use Vvoleman\Core\Domain\Faq\FaqList;
+use Vvoleman\Core\Domain\SiteInfo;
 
 /**
- * Aktuální údaje salonu. Mimo tento plugin volej přes function_exists( 'AnnaLou\Core\site_info' ).
+ * Aktuální údaje salonu. Mimo tento plugin volej přes function_exists( 'Vvoleman\Core\site_info' ).
  */
 function site_info(): SiteInfo {
 	return Plugin::instance()->site_info->current();

@@ -1,0 +1,475 @@
+# Copyright (C) 2026 Vojtěch Voleman
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-19T21:52:05+00:00\n"
+"Project-Id-Version: Vvoleman Core 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/vvoleman-core\n"
+"X-Domain: vvoleman-core\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: vvoleman-core.php:3
+msgid "Vvoleman Core"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: vvoleman-core.php:4
+msgid "https://github.com/vvoleman/masaze-core"
+msgstr ""
+
+#. Description of the plugin
+#: vvoleman-core.php:5
+msgid "Business contacts, address and opening hours in one place (Settings → Site info), with blocks, Block Bindings, WooCommerce integration and product FAQ."
+msgstr ""
+
+#. Author of the plugin
+#: vvoleman-core.php:9
+msgid "Vojtěch Voleman"
+msgstr ""
+
+#: blocks/contact-card/render.php:42
+#: build/blocks/contact-card/render.php:42
+msgid "Address"
+msgstr ""
+
+#: blocks/contact-card/render.php:49
+#: build/blocks/contact-card/render.php:49
+msgid "Phone and email"
+msgstr ""
+
+#: blocks/contact-card/render.php:64
+#: build/blocks/contact-card/render.php:64
+#: src/Domain/Schema.php:41
+msgid "Opening hours"
+msgstr ""
+
+#: blocks/contact-card/render.php:74
+#: build/blocks/contact-card/render.php:74
+msgid "Book online"
+msgstr ""
+
+#: blocks/contact-card/render.php:76
+#: build/blocks/contact-card/render.php:76
+msgid "Directions"
+msgstr ""
+
+#. translators: %s: jméno a IČO
+#: blocks/contact-card/render.php:82
+#: build/blocks/contact-card/render.php:82
+#, php-format
+msgid "Operator: %s"
+msgstr ""
+
+#: blocks/price-table/render.php:30
+#: build/blocks/price-table/render.php:30
+msgid "Service"
+msgstr ""
+
+#: blocks/price-table/render.php:32
+#: build/blocks/price-table/render.php:32
+msgid "Price"
+msgstr ""
+
+#. translators: %s: měna obchodu, např. Kč.
+#: blocks/price-table/render.php:57
+#: build/blocks/price-table/render.php:57
+#, php-format
+msgid "Prices in %s per session."
+msgstr ""
+
+#: blocks/product-faq/render.php:35
+#: build/blocks/product-faq/render.php:35
+msgid "Frequently asked <strong>questions</strong>"
+msgstr ""
+
+#: blocks/product-faq/render.php:37
+#: build/blocks/product-faq/render.php:37
+msgid "Didn't find your answer? Give us a call."
+msgstr ""
+
+#: src/Admin/FaqEditor.php:57
+#: src/Admin/FaqEditor.php:62
+#: src/Admin/FaqEditor.php:80
+#: blocks/product-faq/index.js:10
+#: build/blocks/product-faq/index.js:1
+msgid "FAQ"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:55
+#: src/Admin/SettingsPage.php:65
+#: src/Admin/SettingsPage.php:66
+#: src/Admin/SettingsPage.php:104
+#: src/Blocks/BindingsSource.php:53
+#: blocks/shared/site-info.js:16
+#: blocks/shared/ssr-edit.js:19
+#: build/blocks/contact-card/index.js:1
+#: build/blocks/opening-hours/index.js:1
+#: build/blocks/topbar/index.js:1
+msgid "Site info"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:94
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:105
+msgid "Contacts and opening hours entered here are used in the header, footer, contact page and WooCommerce (store address, email footer)."
+msgstr ""
+
+#: src/Domain/Schema.php:31
+msgid "Business name"
+msgstr ""
+
+#: src/Domain/Schema.php:32
+msgid "Operator"
+msgstr ""
+
+#: src/Domain/Schema.php:32
+msgid "Person or company, shown on the contact page."
+msgstr ""
+
+#: src/Domain/Schema.php:33
+msgid "Company ID"
+msgstr ""
+
+#: src/Domain/Schema.php:34
+msgid "Phone"
+msgstr ""
+
+#: src/Domain/Schema.php:34
+msgid "As it should be displayed, e.g. 123 456 789."
+msgstr ""
+
+#: src/Domain/Schema.php:35
+msgid "Phone note"
+msgstr ""
+
+#: src/Domain/Schema.php:36
+msgid "Email"
+msgstr ""
+
+#: src/Domain/Schema.php:37
+msgid "Street and number"
+msgstr ""
+
+#: src/Domain/Schema.php:38
+msgid "Postcode"
+msgstr ""
+
+#: src/Domain/Schema.php:39
+msgid "City"
+msgstr ""
+
+#: src/Domain/Schema.php:40
+msgid "How to find us"
+msgstr ""
+
+#: src/Domain/Schema.php:40
+msgid "Floor, doorbell, landmark."
+msgstr ""
+
+#: src/Domain/Schema.php:41
+msgid "One line = one table row in the form “Days | time”, e.g. “Monday–Friday | 9:00–19:00”."
+msgstr ""
+
+#: src/Domain/Schema.php:42
+msgid "Short opening hours"
+msgstr ""
+
+#: src/Domain/Schema.php:42
+msgid "For the top bar, e.g. Mon–Fri 9–19."
+msgstr ""
+
+#: src/Domain/Schema.php:43
+msgid "Booking note"
+msgstr ""
+
+#: src/Domain/Schema.php:44
+msgid "Booking link"
+msgstr ""
+
+#: src/Domain/Schema.php:45
+msgid "Map link"
+msgstr ""
+
+#: src/Domain/Schema.php:45
+msgid "Empty = search the address in Google Maps."
+msgstr ""
+
+#: src/Domain/Schema.php:46
+msgid "Facebook"
+msgstr ""
+
+#: src/Domain/Schema.php:47
+msgid "Instagram"
+msgstr ""
+
+#: src/Domain/Schema.php:70
+msgid "Address (street, city)"
+msgstr ""
+
+#: src/Domain/Schema.php:71
+msgid "Address (with postcode)"
+msgstr ""
+
+#: src/Domain/Schema.php:72
+msgid "“Call” link (tel:)"
+msgstr ""
+
+#: src/Domain/Schema.php:73
+msgid "“Write” link (mailto:)"
+msgstr ""
+
+#: src/Domain/Schema.php:74
+msgid "Opening hours (text)"
+msgstr ""
+
+#: views/faq-editor.php:19
+msgid "Question"
+msgstr ""
+
+#: views/faq-editor.php:25
+msgid "Answer"
+msgstr ""
+
+#: views/faq-editor.php:30
+msgid "Move up"
+msgstr ""
+
+#: views/faq-editor.php:31
+msgid "Move down"
+msgstr ""
+
+#: views/faq-editor.php:32
+msgid "Remove"
+msgstr ""
+
+#: views/faq-editor.php:52
+msgid "Add question"
+msgstr ""
+
+#: views/faq-editor.php:57
+msgid "Hide FAQ from the product category"
+msgstr ""
+
+#. translators: 1: značka telefonu, 2: značka platnosti poukazu.
+#: views/faq-editor.php:65
+#, php-format
+msgid "The product page shows the product's questions first, then those of its categories. Answers may contain links and bold text. Placeholders: %1$s phone, %2$s voucher validity."
+msgstr ""
+
+#: vvoleman-core.php:31
+msgid "Vvoleman Core: vendor/ is missing. Run composer install or install the release ZIP."
+msgstr ""
+
+#: blocks/contact-card/index.js:16
+#: blocks/opening-hours/index.js:16
+#: build/blocks/contact-card/index.js:1
+#: build/blocks/opening-hours/index.js:1
+msgid "Style"
+msgstr ""
+
+#: blocks/contact-card/index.js:19
+#: build/blocks/contact-card/index.js:1
+msgid "Compact (footer)"
+msgstr ""
+
+#: blocks/contact-card/index.js:20
+#: build/blocks/contact-card/index.js:1
+msgid "Detailed (contact page)"
+msgstr ""
+
+#: blocks/opening-hours/index.js:19
+#: build/blocks/opening-hours/index.js:1
+msgid "Text lines"
+msgstr ""
+
+#: blocks/opening-hours/index.js:20
+#: build/blocks/opening-hours/index.js:1
+msgid "Table"
+msgstr ""
+
+#: blocks/opening-hours/index.js:27
+#: build/blocks/opening-hours/index.js:1
+msgid "Show booking note"
+msgstr ""
+
+#: blocks/price-table/index.js:16
+#: build/blocks/price-table/index.js:1
+msgid "Price list"
+msgstr ""
+
+#: blocks/price-table/index.js:18
+#: build/blocks/price-table/index.js:1
+msgid "Product category"
+msgstr ""
+
+#: blocks/price-table/index.js:26
+#: build/blocks/price-table/index.js:1
+msgid "Name links to the product"
+msgstr ""
+
+#: blocks/product-faq/index.js:12
+#: build/blocks/product-faq/index.js:1
+msgid "The site shows questions from the product category (Products → Categories) and from the product's FAQ tab."
+msgstr ""
+
+#: blocks/service-prices/index.js:12
+#: build/blocks/service-prices/index.js:1
+msgid "60 min"
+msgstr ""
+
+#: blocks/service-prices/index.js:13
+#: build/blocks/service-prices/index.js:1
+msgid "$10"
+msgstr ""
+
+#: blocks/service-prices/index.js:16
+#: build/blocks/service-prices/index.js:1
+msgid "90 min"
+msgstr ""
+
+#: blocks/service-prices/index.js:17
+#: build/blocks/service-prices/index.js:1
+msgid "$15"
+msgstr ""
+
+#: blocks/shared/ssr-edit.js:24
+#: build/blocks/contact-card/index.js:1
+#: build/blocks/opening-hours/index.js:1
+#: build/blocks/topbar/index.js:1
+msgid "Edit in Settings → Site info"
+msgstr ""
+
+#: blocks/contact-card/block.json
+#: build/blocks/contact-card/block.json
+msgctxt "block title"
+msgid "Contact details"
+msgstr ""
+
+#: blocks/contact-card/block.json
+#: build/blocks/contact-card/block.json
+msgctxt "block description"
+msgid "Address, phone and email from Settings → Site info. Compact for the footer or detailed for the contact page."
+msgstr ""
+
+#: blocks/opening-hours/block.json
+#: build/blocks/opening-hours/block.json
+msgctxt "block title"
+msgid "Opening hours"
+msgstr ""
+
+#: blocks/opening-hours/block.json
+#: build/blocks/opening-hours/block.json
+msgctxt "block description"
+msgid "Opening hours from Settings → Site info."
+msgstr ""
+
+#: blocks/price-table/block.json
+#: build/blocks/price-table/block.json
+msgctxt "block title"
+msgid "Price list from products"
+msgstr ""
+
+#: blocks/price-table/block.json
+#: build/blocks/price-table/block.json
+msgctxt "block description"
+msgid "Table of prices by duration. Reads WooCommerce products from the chosen category, so prices are entered only on products."
+msgstr ""
+
+#: blocks/price-table/block.json
+#: build/blocks/price-table/block.json
+msgctxt "block keyword"
+msgid "price list"
+msgstr ""
+
+#: blocks/price-table/block.json
+#: build/blocks/price-table/block.json
+msgctxt "block keyword"
+msgid "prices"
+msgstr ""
+
+#: blocks/price-table/block.json
+#: build/blocks/price-table/block.json
+msgctxt "block keyword"
+msgid "services"
+msgstr ""
+
+#: blocks/product-faq/block.json
+#: build/blocks/product-faq/block.json
+msgctxt "block title"
+msgid "Product FAQ"
+msgstr ""
+
+#: blocks/product-faq/block.json
+#: build/blocks/product-faq/block.json
+msgctxt "block description"
+msgid "Expandable questions and answers on the product page. Questions are entered on the product category and in the product's FAQ tab."
+msgstr ""
+
+#: blocks/product-faq/block.json
+#: build/blocks/product-faq/block.json
+msgctxt "block keyword"
+msgid "faq"
+msgstr ""
+
+#: blocks/product-faq/block.json
+#: build/blocks/product-faq/block.json
+msgctxt "block keyword"
+msgid "questions"
+msgstr ""
+
+#: blocks/product-faq/block.json
+#: build/blocks/product-faq/block.json
+msgctxt "block keyword"
+msgid "answers"
+msgstr ""
+
+#: blocks/service-prices/block.json
+#: build/blocks/service-prices/block.json
+msgctxt "block title"
+msgid "Prices by duration"
+msgstr ""
+
+#: blocks/service-prices/block.json
+#: build/blocks/service-prices/block.json
+msgctxt "block description"
+msgid "Durations and prices of one product (its variations), e.g. 60 min $10. Belongs in the product template of a product collection."
+msgstr ""
+
+#: blocks/service-prices/block.json
+#: build/blocks/service-prices/block.json
+msgctxt "block keyword"
+msgid "price"
+msgstr ""
+
+#: blocks/service-prices/block.json
+#: build/blocks/service-prices/block.json
+msgctxt "block keyword"
+msgid "duration"
+msgstr ""
+
+#: blocks/service-prices/block.json
+#: build/blocks/service-prices/block.json
+msgctxt "block keyword"
+msgid "variations"
+msgstr ""
+
+#: blocks/topbar/block.json
+#: build/blocks/topbar/block.json
+msgctxt "block title"
+msgid "Contact top bar"
+msgstr ""
+
+#: blocks/topbar/block.json
+#: build/blocks/topbar/block.json
+msgctxt "block description"
+msgid "Thin dark bar with address, opening hours, phone and booking note from Settings → Site info."
+msgstr ""

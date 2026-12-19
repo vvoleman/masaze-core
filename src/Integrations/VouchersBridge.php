@@ -2,16 +2,16 @@
 /**
  * Údaje salonu pro plugin poukazů (PDF, e-maily) přes jeho filtr.
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Integrations;
+namespace Vvoleman\Core\Integrations;
 
-use AnnaLou\Core\Contracts\Hookable;
-use AnnaLou\Core\Contracts\SiteInfoProvider;
-use AnnaLou\Core\Domain\Schema;
+use Vvoleman\Core\Contracts\Hookable;
+use Vvoleman\Core\Contracts\SiteInfoProvider;
+use Vvoleman\Core\Domain\Schema;
 
 /**
  * Poukazy na tomto pluginu nezávisí: když chybí, filtr vrátí jejich vlastní výchozí údaje.
@@ -26,7 +26,7 @@ final readonly class VouchersBridge implements Hookable {
 
 	public function register(): void {
 		add_filter( 'vvoleman_vouchers/site_info', $this->provide( ... ) );
-		add_filter( 'annalou_core_faq_placeholders', $this->faq_placeholders( ... ) );
+		add_filter( 'vvoleman_core_faq_placeholders', $this->faq_placeholders( ... ) );
 	}
 
 	/**

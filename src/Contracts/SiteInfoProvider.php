@@ -2,14 +2,14 @@
 /**
  * Zdroj aktuálních údajů salonu.
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Contracts;
+namespace Vvoleman\Core\Contracts;
 
-use AnnaLou\Core\Domain\SiteInfo;
+use Vvoleman\Core\Domain\SiteInfo;
 
 interface SiteInfoProvider {
 

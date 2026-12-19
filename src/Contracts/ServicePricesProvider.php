@@ -2,14 +2,14 @@
 /**
  * Zdroj cen služeb (v praxi produkty WooCommerce).
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Contracts;
+namespace Vvoleman\Core\Contracts;
 
-use AnnaLou\Core\Domain\Pricing\ServicePrices;
+use Vvoleman\Core\Domain\Pricing\ServicePrices;
 
 interface ServicePricesProvider {
 

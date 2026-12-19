@@ -1,0 +1,475 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs_CZ\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-19T21:52:06+00:00\n"
+"POT-Creation-Date: 2026-12-19T21:51:34+00:00\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"Project-Id-Version: Vvoleman Core 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/vvoleman-core\n"
+"X-Domain: vvoleman-core\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: vvoleman-core.php:3
+msgid "Vvoleman Core"
+msgstr "Vvoleman Core"
+
+#. Plugin URI of the plugin
+#: vvoleman-core.php:4
+msgid "https://github.com/vvoleman/masaze-core"
+msgstr ""
+
+#. Description of the plugin
+#: vvoleman-core.php:5
+msgid "Business contacts, address and opening hours in one place (Settings → Site info), with blocks, Block Bindings, WooCommerce integration and product FAQ."
+msgstr "Kontakty, adresa a otevírací doba na jednom místě (Nastavení → Údaje provozovny): bloky, Block Bindings, propojení s WooCommerce a časté dotazy k produktům."
+
+#. Author of the plugin
+#: vvoleman-core.php:9
+msgid "Vojtěch Voleman"
+msgstr ""
+
+#: blocks/contact-card/render.php:42
+#: build/blocks/contact-card/render.php:42
+msgid "Address"
+msgstr "Adresa"
+
+#: blocks/contact-card/render.php:49
+#: build/blocks/contact-card/render.php:49
+msgid "Phone and email"
+msgstr "Telefon a e-mail"
+
+#: blocks/contact-card/render.php:64
+#: build/blocks/contact-card/render.php:64
+#: src/Domain/Schema.php:41
+msgid "Opening hours"
+msgstr "Otevírací doba"
+
+#: blocks/contact-card/render.php:74
+#: build/blocks/contact-card/render.php:74
+msgid "Book online"
+msgstr "Rezervovat online"
+
+#: blocks/contact-card/render.php:76
+#: build/blocks/contact-card/render.php:76
+msgid "Directions"
+msgstr "Navigovat"
+
+#. translators: %s: jméno a IČO
+#: blocks/contact-card/render.php:82
+#: build/blocks/contact-card/render.php:82
+#, php-format
+msgid "Operator: %s"
+msgstr "Provozovatel: %s"
+
+#: blocks/price-table/render.php:30
+#: build/blocks/price-table/render.php:30
+msgid "Service"
+msgstr "Masáž"
+
+#: blocks/price-table/render.php:32
+#: build/blocks/price-table/render.php:32
+msgid "Price"
+msgstr "Cena"
+
+#. translators: %s: měna obchodu, např. Kč.
+#: blocks/price-table/render.php:57
+#: build/blocks/price-table/render.php:57
+#, php-format
+msgid "Prices in %s per session."
+msgstr "Ceny v %s za jednu masáž."
+
+#: blocks/product-faq/render.php:35
+#: build/blocks/product-faq/render.php:35
+msgid "Frequently asked <strong>questions</strong>"
+msgstr "Časté <strong>dotazy</strong>"
+
+#: blocks/product-faq/render.php:37
+#: build/blocks/product-faq/render.php:37
+msgid "Didn't find your answer? Give us a call."
+msgstr "Nenašli jste odpověď? Zavolejte nám."
+
+#: src/Admin/FaqEditor.php:57
+#: src/Admin/FaqEditor.php:62
+#: src/Admin/FaqEditor.php:80
+#: blocks/product-faq/index.js:10
+#: build/blocks/product-faq/index.js:1
+msgid "FAQ"
+msgstr "Časté dotazy"
+
+#: src/Admin/SettingsPage.php:55
+#: src/Admin/SettingsPage.php:65
+#: src/Admin/SettingsPage.php:66
+#: src/Admin/SettingsPage.php:104
+#: src/Blocks/BindingsSource.php:53
+#: blocks/shared/site-info.js:16
+#: blocks/shared/ssr-edit.js:19
+#: build/blocks/contact-card/index.js:1
+#: build/blocks/opening-hours/index.js:1
+#: build/blocks/topbar/index.js:1
+msgid "Site info"
+msgstr "Údaje provozovny"
+
+#: src/Admin/SettingsPage.php:94
+msgid "Settings"
+msgstr "Nastavení"
+
+#: src/Admin/SettingsPage.php:105
+msgid "Contacts and opening hours entered here are used in the header, footer, contact page and WooCommerce (store address, email footer)."
+msgstr "Kontakty a otevírací doba se odsud propíšou do hlavičky, patičky, stránky Kontakt a do WooCommerce (adresa obchodu, patička e-mailů)."
+
+#: src/Domain/Schema.php:31
+msgid "Business name"
+msgstr "Název provozovny"
+
+#: src/Domain/Schema.php:32
+msgid "Operator"
+msgstr "Provozovatel"
+
+#: src/Domain/Schema.php:32
+msgid "Person or company, shown on the contact page."
+msgstr "Jméno nebo firma, zobrazí se na stránce Kontakt."
+
+#: src/Domain/Schema.php:33
+msgid "Company ID"
+msgstr "IČO"
+
+#: src/Domain/Schema.php:34
+msgid "Phone"
+msgstr "Telefon"
+
+#: src/Domain/Schema.php:34
+msgid "As it should be displayed, e.g. 123 456 789."
+msgstr "Tak, jak se má zobrazit, např. 725 281 398."
+
+#: src/Domain/Schema.php:35
+msgid "Phone note"
+msgstr "Poznámka k telefonu"
+
+#: src/Domain/Schema.php:36
+msgid "Email"
+msgstr "E-mail"
+
+#: src/Domain/Schema.php:37
+msgid "Street and number"
+msgstr "Ulice a číslo"
+
+#: src/Domain/Schema.php:38
+msgid "Postcode"
+msgstr "PSČ"
+
+#: src/Domain/Schema.php:39
+msgid "City"
+msgstr "Město"
+
+#: src/Domain/Schema.php:40
+msgid "How to find us"
+msgstr "Jak nás najdete"
+
+#: src/Domain/Schema.php:40
+msgid "Floor, doorbell, landmark."
+msgstr "Patro, zvonek, orientační bod."
+
+#: src/Domain/Schema.php:41
+msgid "One line = one table row in the form “Days | time”, e.g. “Monday–Friday | 9:00–19:00”."
+msgstr "Jeden řádek = jeden řádek tabulky ve tvaru „Dny | čas“, např. „Pondělí–pátek | 9:00–19:00“."
+
+#: src/Domain/Schema.php:42
+msgid "Short opening hours"
+msgstr "Otevírací doba zkráceně"
+
+#: src/Domain/Schema.php:42
+msgid "For the top bar, e.g. Mon–Fri 9–19."
+msgstr "Pro horní lištu, např. po–pá 9–19."
+
+#: src/Domain/Schema.php:43
+msgid "Booking note"
+msgstr "Poznámka k objednání"
+
+#: src/Domain/Schema.php:44
+msgid "Booking link"
+msgstr "Odkaz na rezervace"
+
+#: src/Domain/Schema.php:45
+msgid "Map link"
+msgstr "Odkaz na mapu"
+
+#: src/Domain/Schema.php:45
+msgid "Empty = search the address in Google Maps."
+msgstr "Prázdné = vyhledání adresy v Google Mapách."
+
+#: src/Domain/Schema.php:46
+msgid "Facebook"
+msgstr "Facebook"
+
+#: src/Domain/Schema.php:47
+msgid "Instagram"
+msgstr "Instagram"
+
+#: src/Domain/Schema.php:70
+msgid "Address (street, city)"
+msgstr "Adresa (ulice, město)"
+
+#: src/Domain/Schema.php:71
+msgid "Address (with postcode)"
+msgstr "Adresa (s PSČ)"
+
+#: src/Domain/Schema.php:72
+msgid "“Call” link (tel:)"
+msgstr "Odkaz „Zavolat“ (tel:)"
+
+#: src/Domain/Schema.php:73
+msgid "“Write” link (mailto:)"
+msgstr "Odkaz „Napsat“ (mailto:)"
+
+#: src/Domain/Schema.php:74
+msgid "Opening hours (text)"
+msgstr "Otevírací doba (text)"
+
+#: views/faq-editor.php:19
+msgid "Question"
+msgstr "Otázka"
+
+#: views/faq-editor.php:25
+msgid "Answer"
+msgstr "Odpověď"
+
+#: views/faq-editor.php:30
+msgid "Move up"
+msgstr "Posunout výš"
+
+#: views/faq-editor.php:31
+msgid "Move down"
+msgstr "Posunout níž"
+
+#: views/faq-editor.php:32
+msgid "Remove"
+msgstr "Odebrat"
+
+#: views/faq-editor.php:52
+msgid "Add question"
+msgstr "Přidat otázku"
+
+#: views/faq-editor.php:57
+msgid "Hide FAQ from the product category"
+msgstr "Nezobrazovat časté dotazy z kategorie produktu"
+
+#. translators: 1: značka telefonu, 2: značka platnosti poukazu.
+#: views/faq-editor.php:65
+#, php-format
+msgid "The product page shows the product's questions first, then those of its categories. Answers may contain links and bold text. Placeholders: %1$s phone, %2$s voucher validity."
+msgstr "Na detailu produktu se ukážou nejdřív dotazy produktu, pak dotazy jeho kategorií. Odpověď smí obsahovat odkazy a tučné písmo. Značky: %1$s telefon salonu, %2$s platnost poukazu."
+
+#: vvoleman-core.php:31
+msgid "Vvoleman Core: vendor/ is missing. Run composer install or install the release ZIP."
+msgstr "Vvoleman Core: chybí vendor/. Spusť composer install, nebo nainstaluj release ZIP."
+
+#: blocks/contact-card/index.js:16
+#: blocks/opening-hours/index.js:16
+#: build/blocks/contact-card/index.js:1
+#: build/blocks/opening-hours/index.js:1
+msgid "Style"
+msgstr "Vzhled"
+
+#: blocks/contact-card/index.js:19
+#: build/blocks/contact-card/index.js:1
+msgid "Compact (footer)"
+msgstr "Kompaktně (patička)"
+
+#: blocks/contact-card/index.js:20
+#: build/blocks/contact-card/index.js:1
+msgid "Detailed (contact page)"
+msgstr "Podrobně (stránka Kontakt)"
+
+#: blocks/opening-hours/index.js:19
+#: build/blocks/opening-hours/index.js:1
+msgid "Text lines"
+msgstr "Řádky textu"
+
+#: blocks/opening-hours/index.js:20
+#: build/blocks/opening-hours/index.js:1
+msgid "Table"
+msgstr "Tabulka"
+
+#: blocks/opening-hours/index.js:27
+#: build/blocks/opening-hours/index.js:1
+msgid "Show booking note"
+msgstr "Zobrazit poznámku k objednání"
+
+#: blocks/price-table/index.js:16
+#: build/blocks/price-table/index.js:1
+msgid "Price list"
+msgstr "Ceník"
+
+#: blocks/price-table/index.js:18
+#: build/blocks/price-table/index.js:1
+msgid "Product category"
+msgstr "Kategorie produktů"
+
+#: blocks/price-table/index.js:26
+#: build/blocks/price-table/index.js:1
+msgid "Name links to the product"
+msgstr "Název odkazuje na produkt (poukaz)"
+
+#: blocks/product-faq/index.js:12
+#: build/blocks/product-faq/index.js:1
+msgid "The site shows questions from the product category (Products → Categories) and from the product's FAQ tab."
+msgstr "Na webu se ukážou otázky z kategorie produktu (Produkty → Kategorie) a ze záložky Časté dotazy u produktu."
+
+#: blocks/service-prices/index.js:12
+#: build/blocks/service-prices/index.js:1
+msgid "60 min"
+msgstr "60 min"
+
+#: blocks/service-prices/index.js:13
+#: build/blocks/service-prices/index.js:1
+msgid "$10"
+msgstr "1 000 Kč"
+
+#: blocks/service-prices/index.js:16
+#: build/blocks/service-prices/index.js:1
+msgid "90 min"
+msgstr "90 min"
+
+#: blocks/service-prices/index.js:17
+#: build/blocks/service-prices/index.js:1
+msgid "$15"
+msgstr "1 500 Kč"
+
+#: blocks/shared/ssr-edit.js:24
+#: build/blocks/contact-card/index.js:1
+#: build/blocks/opening-hours/index.js:1
+#: build/blocks/topbar/index.js:1
+msgid "Edit in Settings → Site info"
+msgstr "Upravit v Nastavení → Údaje provozovny"
+
+#: blocks/contact-card/block.json
+#: build/blocks/contact-card/block.json
+msgctxt "block title"
+msgid "Contact details"
+msgstr "Kontaktní údaje"
+
+#: blocks/contact-card/block.json
+#: build/blocks/contact-card/block.json
+msgctxt "block description"
+msgid "Address, phone and email from Settings → Site info. Compact for the footer or detailed for the contact page."
+msgstr "Adresa, telefon a e-mail z Nastavení → Údaje provozovny. Kompaktně do patičky, nebo podrobně na stránku Kontakt."
+
+#: blocks/opening-hours/block.json
+#: build/blocks/opening-hours/block.json
+msgctxt "block title"
+msgid "Opening hours"
+msgstr "Otevírací doba"
+
+#: blocks/opening-hours/block.json
+#: build/blocks/opening-hours/block.json
+msgctxt "block description"
+msgid "Opening hours from Settings → Site info."
+msgstr "Otevírací doba z Nastavení → Údaje provozovny."
+
+#: blocks/price-table/block.json
+#: build/blocks/price-table/block.json
+msgctxt "block title"
+msgid "Price list from products"
+msgstr "Ceník z produktů"
+
+#: blocks/price-table/block.json
+#: build/blocks/price-table/block.json
+msgctxt "block description"
+msgid "Table of prices by duration. Reads WooCommerce products from the chosen category, so prices are entered only on products."
+msgstr "Tabulka cen masáží podle délky. Čte produkty WooCommerce z vybrané kategorie, takže se ceny píšou jen u produktů."
+
+#: blocks/price-table/block.json
+#: build/blocks/price-table/block.json
+msgctxt "block keyword"
+msgid "price list"
+msgstr "ceník"
+
+#: blocks/price-table/block.json
+#: build/blocks/price-table/block.json
+msgctxt "block keyword"
+msgid "prices"
+msgstr "ceny"
+
+#: blocks/price-table/block.json
+#: build/blocks/price-table/block.json
+msgctxt "block keyword"
+msgid "services"
+msgstr "masáže"
+
+#: blocks/product-faq/block.json
+#: build/blocks/product-faq/block.json
+msgctxt "block title"
+msgid "Product FAQ"
+msgstr "Časté dotazy k produktu"
+
+#: blocks/product-faq/block.json
+#: build/blocks/product-faq/block.json
+msgctxt "block description"
+msgid "Expandable questions and answers on the product page. Questions are entered on the product category and in the product's FAQ tab."
+msgstr "Rozbalovací otázky a odpovědi na detailu produktu. Otázky se zadávají u kategorie produktů a v záložce Časté dotazy u produktu."
+
+#: blocks/product-faq/block.json
+#: build/blocks/product-faq/block.json
+msgctxt "block keyword"
+msgid "faq"
+msgstr "faq"
+
+#: blocks/product-faq/block.json
+#: build/blocks/product-faq/block.json
+msgctxt "block keyword"
+msgid "questions"
+msgstr "dotazy"
+
+#: blocks/product-faq/block.json
+#: build/blocks/product-faq/block.json
+msgctxt "block keyword"
+msgid "answers"
+msgstr "otázky"
+
+#: blocks/service-prices/block.json
+#: build/blocks/service-prices/block.json
+msgctxt "block title"
+msgid "Prices by duration"
+msgstr "Ceny masáže podle délky"
+
+#: blocks/service-prices/block.json
+#: build/blocks/service-prices/block.json
+msgctxt "block description"
+msgid "Durations and prices of one product (its variations), e.g. 60 min $10. Belongs in the product template of a product collection."
+msgstr "Délky a ceny jedné masáže (variant produktu), např. 60 min 1 000 Kč. Patří do šablony produktu v kolekci produktů."
+
+#: blocks/service-prices/block.json
+#: build/blocks/service-prices/block.json
+msgctxt "block keyword"
+msgid "price"
+msgstr "cena"
+
+#: blocks/service-prices/block.json
+#: build/blocks/service-prices/block.json
+msgctxt "block keyword"
+msgid "duration"
+msgstr "délka"
+
+#: blocks/service-prices/block.json
+#: build/blocks/service-prices/block.json
+msgctxt "block keyword"
+msgid "variations"
+msgstr "varianty"
+
+#: blocks/topbar/block.json
+#: build/blocks/topbar/block.json
+msgctxt "block title"
+msgid "Contact top bar"
+msgstr "Horní lišta s kontakty"
+
+#: blocks/topbar/block.json
+#: build/blocks/topbar/block.json
+msgctxt "block description"
+msgid "Thin dark bar with address, opening hours, phone and booking note from Settings → Site info."
+msgstr "Tenký tmavý pruh: adresa, otevírací doba, telefon a poznámka k objednání. Údaje se berou z Nastavení → Údaje provozovny."

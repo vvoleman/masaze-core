@@ -1,6 +1,6 @@
 {
-	"name": "vvoleman/annalou-core",
-	"description": "Anna Lou – údaje salonu (kontakty, otevírací doba) pro šablonu, bloky a WooCommerce",
+	"name": "vvoleman/vvoleman-core",
+	"description": "Business contacts, opening hours and product FAQ for blocks and WooCommerce",
 	"type": "wordpress-plugin",
 	"license": "GPL-2.0-or-later",
 	"require": {
@@ -18,7 +18,7 @@
 	},
 	"autoload": {
 		"psr-4": {
-			"AnnaLou\\Core\\": "src/"
+			"Vvoleman\\Core\\": "src/"
 		},
 		"files": [
 			"src/functions.php"
@@ -26,7 +26,7 @@
 	},
 	"autoload-dev": {
 		"psr-4": {
-			"AnnaLou\\Core\\Tests\\": "tests/"
+			"Vvoleman\\Core\\Tests\\": "tests/"
 		}
 	},
 	"config": {

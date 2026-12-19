@@ -16,12 +16,12 @@ export function SiteInfoEdit( { name, attributes, controls = null } ) {
 	return (
 		<div { ...useBlockProps() }>
 			<InspectorControls>
-				<PanelBody title={ __( 'Údaje salonu', 'annalou-core' ) }>
+				<PanelBody title={ __( 'Site info', 'vvoleman-core' ) }>
 					{ controls }
 					{ settingsUrl && (
 						<p>
 							<ExternalLink href={ settingsUrl }>
-								{ __( 'Upravit ve Nastavení → Údaje salonu', 'annalou-core' ) }
+								{ __( 'Edit in Settings → Site info', 'vvoleman-core' ) }
 							</ExternalLink>
 						</p>
 					) }

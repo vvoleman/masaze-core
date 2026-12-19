@@ -2,12 +2,12 @@
 /**
  * Služba (masáž) a její ceny podle délky.
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Domain\Pricing;
+namespace Vvoleman\Core\Domain\Pricing;
 
 final readonly class ServicePrices {
 

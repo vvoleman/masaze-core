@@ -2,12 +2,12 @@
 /**
  * Aktuální údaje salonu (neměnný objekt) včetně odvozených hodnot.
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Domain;
+namespace Vvoleman\Core\Domain;
 
 final readonly class SiteInfo {
 

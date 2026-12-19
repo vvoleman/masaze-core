@@ -2,12 +2,12 @@
 /**
  * Jedna otázka s odpovědí.
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Domain\Faq;
+namespace Vvoleman\Core\Domain\Faq;
 
 final readonly class FaqItem {
 

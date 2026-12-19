@@ -13,9 +13,9 @@ function Edit( { name, attributes, setAttributes } ) {
 	return (
 		<div { ...useBlockProps() }>
 			<InspectorControls>
-				<PanelBody title={ __( 'Ceník', 'annalou-core' ) }>
+				<PanelBody title={ __( 'Price list', 'vvoleman-core' ) }>
 					<SelectControl
-						label={ __( 'Kategorie produktů', 'annalou-core' ) }
+						label={ __( 'Product category', 'vvoleman-core' ) }
 						value={ attributes.category }
 						options={ options.length ? options : [ { label: attributes.category, value: attributes.category } ] }
 						onChange={ ( category ) => setAttributes( { category } ) }
@@ -23,7 +23,7 @@ function Edit( { name, attributes, setAttributes } ) {
 						__next40pxDefaultSize
 					/>
 					<ToggleControl
-						label={ __( 'Název odkazuje na produkt (poukaz)', 'annalou-core' ) }
+						label={ __( 'Name links to the product', 'vvoleman-core' ) }
 						checked={ attributes.linkToProduct }
 						onChange={ ( linkToProduct ) => setAttributes( { linkToProduct } ) }
 						__nextHasNoMarginBottom

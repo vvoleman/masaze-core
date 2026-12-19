@@ -1,25 +1,25 @@
 <?php
 /**
- * Block Bindings zdroj annalou/site-info (PHP část) a data pro jeho JS část v editoru.
+ * Block Bindings zdroj vvoleman-core/site-info (PHP část) a data pro jeho JS část v editoru.
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Blocks;
+namespace Vvoleman\Core\Blocks;
 
-use AnnaLou\Core\Admin\SettingsPage;
-use AnnaLou\Core\Contracts\Hookable;
-use AnnaLou\Core\Contracts\SiteInfoProvider;
-use AnnaLou\Core\Domain\Schema;
+use Vvoleman\Core\Admin\SettingsPage;
+use Vvoleman\Core\Contracts\Hookable;
+use Vvoleman\Core\Contracts\SiteInfoProvider;
+use Vvoleman\Core\Domain\Schema;
 
 /**
- * V bloku: metadata.bindings.<atribut> = { source: "annalou/site-info", args: { key: "phone" } }.
+ * V bloku: metadata.bindings.<atribut> = { source: "vvoleman-core/site-info", args: { key: "phone" } }.
  */
 final readonly class BindingsSource implements Hookable {
 
-	public const NAME = 'annalou/site-info';
+	public const NAME = 'vvoleman-core/site-info';
 
 	public function __construct(
 		private Schema $schema,
@@ -50,14 +50,14 @@ final readonly class BindingsSource implements Hookable {
 		register_block_bindings_source(
 			self::NAME,
 			array(
-				'label'              => __( 'Údaje salonu', 'annalou-core' ),
+				'label'              => __( 'Site info', 'vvoleman-core' ),
 				'get_value_callback' => $this->value( ... ),
 			)
 		);
 	}
 
 	/**
-	 * Hodnoty a popisky pro náhled v editoru a výběr pole (window.annalouSiteInfo).
+	 * Hodnoty a popisky pro náhled v editoru a výběr pole (window.vvolemanCoreSiteInfo).
 	 */
 	private function enqueue_editor_data(): void {
 		$labels = $this->schema->bindable();
@@ -67,11 +67,11 @@ final readonly class BindingsSource implements Hookable {
 			'settings' => SettingsPage::url(),
 		);
 
-		wp_register_script( 'annalou-site-info-data', false, array(), $this->version, false );
-		wp_enqueue_script( 'annalou-site-info-data' );
+		wp_register_script( 'vvoleman-core-site-info-data', false, array(), $this->version, false );
+		wp_enqueue_script( 'vvoleman-core-site-info-data' );
 		wp_add_inline_script(
-			'annalou-site-info-data',
-			'window.annalouSiteInfo = ' . wp_json_encode( $data, JSON_HEX_TAG | JSON_HEX_AMP | JSON_UNESCAPED_UNICODE ) . ';'
+			'vvoleman-core-site-info-data',
+			'window.vvolemanCoreSiteInfo = ' . wp_json_encode( $data, JSON_HEX_TAG | JSON_HEX_AMP | JSON_UNESCAPED_UNICODE ) . ';'
 		);
 	}
 }

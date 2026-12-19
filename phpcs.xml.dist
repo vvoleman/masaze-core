@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<ruleset name="AnnaLou Core">
+<ruleset name="Vvoleman Core">
 	<file>.</file>
 	<exclude-pattern>/vendor/*</exclude-pattern>
 	<exclude-pattern>/node_modules/*</exclude-pattern>
@@ -17,10 +17,10 @@
 	<rule ref="WordPress.Security"/>
 	<rule ref="PHPCompatibilityWP"/>
 	<rule ref="WordPress.WP.I18n">
-		<properties><property name="text_domain" type="array"><element value="annalou-core"/></property></properties>
+		<properties><property name="text_domain" type="array"><element value="vvoleman-core"/></property></properties>
 	</rule>
 	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
-		<properties><property name="prefixes" type="array"><element value="annalou_core"/><element value="AnnaLou\Core"/></property></properties>
+		<properties><property name="prefixes" type="array"><element value="vvoleman_core"/><element value="Vvoleman\Core"/></property></properties>
 	</rule>
 	<!-- Soubory pojmenované podle obsahu, ne podle tříd WP stylu. -->
 	<rule ref="WordPress.Files.FileName"><exclude-pattern>*</exclude-pattern></rule>

@@ -2,16 +2,16 @@
 /**
  * Ceny služeb z produktů WooCommerce: variabilní produkt = masáž, varianta = délka.
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Integrations;
+namespace Vvoleman\Core\Integrations;
 
-use AnnaLou\Core\Contracts\ServicePricesProvider;
-use AnnaLou\Core\Domain\Pricing\Price;
-use AnnaLou\Core\Domain\Pricing\ServicePrices;
+use Vvoleman\Core\Contracts\ServicePricesProvider;
+use Vvoleman\Core\Domain\Pricing\Price;
+use Vvoleman\Core\Domain\Pricing\ServicePrices;
 use WC_Product;
 use WC_Product_Variable;
 use WC_Product_Variation;

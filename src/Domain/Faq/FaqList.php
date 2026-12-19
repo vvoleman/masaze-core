@@ -2,12 +2,12 @@
 /**
  * Seznam častých dotazů (u kategorie produktů nebo u produktu).
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Domain\Faq;
+namespace Vvoleman\Core\Domain\Faq;
 
 /**
  * Neměnný seznam: položky bez otázky nebo bez odpovědi se zahodí, nejvýš MAX_ITEMS.

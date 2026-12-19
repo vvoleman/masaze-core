@@ -6,12 +6,12 @@ import metadata from './block.json';
 // Otázky závisí na konkrétním produktu, v editoru šablony proto jen popis místo náhledu.
 function Edit() {
 	return (
-		<div { ...useBlockProps( { className: 'annalou-faq-placeholder' } ) }>
-			<h2>{ __( 'Časté dotazy', 'annalou-core' ) }</h2>
+		<div { ...useBlockProps( { className: 'vc-faq-placeholder' } ) }>
+			<h2>{ __( 'FAQ', 'vvoleman-core' ) }</h2>
 			<p>
 				{ __(
-					'Na webu se ukážou otázky z kategorie produktu (Produkty → Kategorie) a ze záložky Časté dotazy u produktu.',
-					'annalou-core'
+					'The site shows questions from the product category (Products → Categories) and from the product\'s FAQ tab.',
+					'vvoleman-core'
 				) }
 			</p>
 		</div>

@@ -2,17 +2,17 @@
 /**
  * Úprava častých dotazů v administraci: u kategorie produktů a v záložce produktu.
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Admin;
+namespace Vvoleman\Core\Admin;
 
-use AnnaLou\Core\Contracts\Hookable;
-use AnnaLou\Core\Domain\Faq\FaqList;
-use AnnaLou\Core\Faq\FaqRepository;
-use AnnaLou\Core\Faq\ProductFaq;
+use Vvoleman\Core\Contracts\Hookable;
+use Vvoleman\Core\Domain\Faq\FaqList;
+use Vvoleman\Core\Faq\FaqRepository;
+use Vvoleman\Core\Faq\ProductFaq;
 use WC_Product;
 use WP_Term;
 
@@ -22,10 +22,10 @@ use WP_Term;
  */
 final readonly class FaqEditor implements Hookable {
 
-	private const FIELD        = 'annalou_faq';
-	private const HIDE_FIELD   = 'annalou_faq_hide_category';
-	private const NONCE_FIELD  = 'annalou_faq_nonce';
-	private const NONCE_ACTION = 'annalou_faq_save';
+	private const FIELD        = 'vvoleman_core_faq';
+	private const HIDE_FIELD   = 'vvoleman_core_faq_hide_category';
+	private const NONCE_FIELD  = 'vvoleman_core_faq_nonce';
+	private const NONCE_ACTION = 'vvoleman_core_faq_save';
 
 	/**
 	 * @param FaqRepository $repository Úložiště.
@@ -54,12 +54,12 @@ final readonly class FaqEditor implements Hookable {
 
 	private function render_add_term(): void {
 		echo '<div class="form-field">';
-		$this->render_editor( new FaqList(), __( 'Časté dotazy', 'annalou-core' ) );
+		$this->render_editor( new FaqList(), __( 'FAQ', 'vvoleman-core' ) );
 		echo '</div>';
 	}
 
 	private function render_edit_term( WP_Term $term ): void {
-		echo '<tr class="form-field"><th scope="row">' . esc_html__( 'Časté dotazy', 'annalou-core' ) . '</th><td>';
+		echo '<tr class="form-field"><th scope="row">' . esc_html__( 'FAQ', 'vvoleman-core' ) . '</th><td>';
 		$this->render_editor( $this->repository->for_term( $term->term_id ), '' );
 		echo '</td></tr>';
 	}
@@ -76,9 +76,9 @@ final readonly class FaqEditor implements Hookable {
 	 * @return array<string, array<string, mixed>>
 	 */
 	private function add_product_tab( array $tabs ): array {
-		$tabs['annalou_faq'] = array(
-			'label'    => __( 'Časté dotazy', 'annalou-core' ),
-			'target'   => 'annalou_faq_panel',
+		$tabs['vvoleman_core_faq'] = array(
+			'label'    => __( 'FAQ', 'vvoleman-core' ),
+			'target'   => 'vvoleman_core_faq_panel',
 			'class'    => array(),
 			'priority' => 80,
 		);
@@ -87,7 +87,7 @@ final readonly class FaqEditor implements Hookable {
 
 	private function render_product_panel(): void {
 		$product_id = (int) get_the_ID();
-		echo '<div id="annalou_faq_panel" class="panel woocommerce_options_panel hidden"><div class="options_group annalou-faq-panel">';
+		echo '<div id="vvoleman_core_faq_panel" class="panel woocommerce_options_panel hidden"><div class="options_group vc-faq-panel">';
 		$this->render_editor( $this->repository->for_product( $product_id ), '', $this->repository->hides_category( $product_id ) );
 		echo '</div></div>';
 	}
@@ -111,8 +111,8 @@ final readonly class FaqEditor implements Hookable {
 		if ( ! $is_category && ! $is_product ) {
 			return;
 		}
-		wp_enqueue_script( 'annalou-faq-editor', $this->plugin_url . 'assets/admin/faq-editor.js', array(), $this->version, array( 'in_footer' => true ) );
-		wp_enqueue_style( 'annalou-faq-editor', $this->plugin_url . 'assets/admin/faq-editor.css', array(), $this->version );
+		wp_enqueue_script( 'vvoleman-core-faq-editor', $this->plugin_url . 'assets/admin/faq-editor.js', array(), $this->version, array( 'in_footer' => true ) );
+		wp_enqueue_style( 'vvoleman-core-faq-editor', $this->plugin_url . 'assets/admin/faq-editor.css', array(), $this->version );
 	}
 
 	/**
@@ -121,7 +121,7 @@ final readonly class FaqEditor implements Hookable {
 	 * @param bool|null $hide_category Přepínač „Nezobrazovat dotazy z kategorie“ (null = jen u produktu).
 	 */
 	private function render_editor( FaqList $faq, string $label, ?bool $hide_category = null ): void {
-		$annalou_core_faq = array(
+		$vvoleman_core_faq = array(
 			'items'         => $faq->items,
 			'label'         => $label,
 			'field'         => self::FIELD,

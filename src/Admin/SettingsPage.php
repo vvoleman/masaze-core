@@ -1,21 +1,21 @@
 <?php
 /**
- * Nastavení → Údaje salonu (Settings API).
+ * Nastavení → Údaje provozovny (Settings API).
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Admin;
+namespace Vvoleman\Core\Admin;
 
-use AnnaLou\Core\Contracts\Hookable;
-use AnnaLou\Core\Contracts\SiteInfoProvider;
-use AnnaLou\Core\Domain\Field;
-use AnnaLou\Core\Domain\FieldType;
-use AnnaLou\Core\Domain\Sanitizer;
-use AnnaLou\Core\Domain\Schema;
-use AnnaLou\Core\OptionSiteInfoRepository;
+use Vvoleman\Core\Contracts\Hookable;
+use Vvoleman\Core\Contracts\SiteInfoProvider;
+use Vvoleman\Core\Domain\Field;
+use Vvoleman\Core\Domain\FieldType;
+use Vvoleman\Core\Domain\Sanitizer;
+use Vvoleman\Core\Domain\Schema;
+use Vvoleman\Core\OptionSiteInfoRepository;
 
 /**
  * Registrace option, stránka v administraci a pole formuláře.
@@ -23,10 +23,10 @@ use AnnaLou\Core\OptionSiteInfoRepository;
  */
 final readonly class SettingsPage implements Hookable {
 
-	public const SLUG       = 'annalou-site';
+	public const SLUG       = 'vvoleman-core-site-info';
 	public const CAPABILITY = 'manage_options';
-	private const GROUP     = 'annalou_site';
-	private const SECTION   = 'annalou_site_main';
+	private const GROUP     = 'vvoleman_core_site_info';
+	private const SECTION   = 'vvoleman_core_site_info_main';
 
 	public function __construct(
 		private Schema $schema,
@@ -52,7 +52,7 @@ final readonly class SettingsPage implements Hookable {
 			OptionSiteInfoRepository::OPTION,
 			array(
 				'type'              => 'object',
-				'label'             => __( 'Údaje salonu', 'annalou-core' ),
+				'label'             => __( 'Site info', 'vvoleman-core' ),
 				'sanitize_callback' => $this->sanitizer,
 				'default'           => array(),
 				'show_in_rest'      => array( 'schema' => $this->schema->rest_schema() ),
@@ -62,8 +62,8 @@ final readonly class SettingsPage implements Hookable {
 
 	private function add_page(): void {
 		add_options_page(
-			__( 'Údaje salonu', 'annalou-core' ),
-			__( 'Údaje salonu', 'annalou-core' ),
+			__( 'Site info', 'vvoleman-core' ),
+			__( 'Site info', 'vvoleman-core' ),
 			self::CAPABILITY,
 			self::SLUG,
 			$this->render_page( ... )
@@ -74,12 +74,12 @@ final readonly class SettingsPage implements Hookable {
 		add_settings_section( self::SECTION, '', '__return_false', self::SLUG );
 		foreach ( $this->schema->fields() as $field ) {
 			add_settings_field(
-				'annalou_site_' . $field->key,
+				'vvoleman_core_site_info_' . $field->key,
 				esc_html( $field->label ),
 				fn() => $this->render_field( $field ),
 				self::SLUG,
 				self::SECTION,
-				array( 'label_for' => 'annalou_site_' . $field->key )
+				array( 'label_for' => 'vvoleman_core_site_info_' . $field->key )
 			);
 		}
 	}
@@ -91,7 +91,7 @@ final readonly class SettingsPage implements Hookable {
 	 * @return array<int|string, string>
 	 */
 	private function action_links( array $links ): array {
-		array_unshift( $links, sprintf( '<a href="%s">%s</a>', esc_url( self::url() ), esc_html__( 'Nastavení', 'annalou-core' ) ) );
+		array_unshift( $links, sprintf( '<a href="%s">%s</a>', esc_url( self::url() ), esc_html__( 'Settings', 'vvoleman-core' ) ) );
 		return $links;
 	}
 
@@ -101,8 +101,8 @@ final readonly class SettingsPage implements Hookable {
 		}
 		?>
 		<div class="wrap">
-			<h1><?php esc_html_e( 'Údaje salonu', 'annalou-core' ); ?></h1>
-			<p><?php esc_html_e( 'Kontakty a otevírací doba se odsud propíšou do hlavičky, patičky, stránky Kontakt a do WooCommerce (adresa obchodu, patička e-mailů).', 'annalou-core' ); ?></p>
+			<h1><?php esc_html_e( 'Site info', 'vvoleman-core' ); ?></h1>
+			<p><?php esc_html_e( 'Contacts and opening hours entered here are used in the header, footer, contact page and WooCommerce (store address, email footer).', 'vvoleman-core' ); ?></p>
 			<form action="<?php echo esc_url( admin_url( 'options.php' ) ); ?>" method="post">
 				<?php
 				settings_fields( self::GROUP );
@@ -115,7 +115,7 @@ final readonly class SettingsPage implements Hookable {
 	}
 
 	private function render_field( Field $field ): void {
-		$id   = 'annalou_site_' . $field->key;
+		$id   = 'vvoleman_core_site_info_' . $field->key;
 		$name = OptionSiteInfoRepository::OPTION . '[' . $field->key . ']';
 		$info = $this->provider->current();
 

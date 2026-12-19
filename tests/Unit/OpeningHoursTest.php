@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Tests\Unit;
+namespace Vvoleman\Core\Tests\Unit;
 
-use AnnaLou\Core\Domain\OpeningHours;
-use AnnaLou\Core\Domain\OpeningHoursRow;
+use Vvoleman\Core\Domain\OpeningHours;
+use Vvoleman\Core\Domain\OpeningHoursRow;
 use PHPUnit\Framework\TestCase;
 
 final class OpeningHoursTest extends TestCase {

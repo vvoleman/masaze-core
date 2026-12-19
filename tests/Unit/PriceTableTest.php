@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Tests\Unit;
+namespace Vvoleman\Core\Tests\Unit;
 
-use AnnaLou\Core\Domain\Pricing\Price;
-use AnnaLou\Core\Domain\Pricing\PriceTable;
-use AnnaLou\Core\Domain\Pricing\ServicePrices;
+use Vvoleman\Core\Domain\Pricing\Price;
+use Vvoleman\Core\Domain\Pricing\PriceTable;
+use Vvoleman\Core\Domain\Pricing\ServicePrices;
 use PHPUnit\Framework\TestCase;
 
 final class PriceTableTest extends TestCase {

@@ -1,12 +1,12 @@
 {
 	"$schema": "https://schemas.wp.org/trunk/block.json",
 	"apiVersion": 3,
-	"name": "annalou/contact-card",
-	"title": "Kontaktní údaje",
+	"name": "vvoleman-core/contact-card",
+	"title": "Contact details",
 	"category": "widgets",
 	"icon": "location",
-	"description": "Adresa, telefon a e-mail z Nastavení → Údaje salonu. Kompaktně do patičky, nebo podrobně na stránku Kontakt.",
-	"textdomain": "annalou-core",
+	"description": "Address, phone and email from Settings → Site info. Compact for the footer or detailed for the contact page.",
+	"textdomain": "vvoleman-core",
 	"attributes": {
 		"layout": { "type": "string", "enum": [ "compact", "detailed" ], "default": "compact" }
 	},

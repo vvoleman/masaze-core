@@ -2,23 +2,23 @@
 /**
  * Časté dotazy v metadatech: u kategorie produktů (term meta) a u produktu (post meta).
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Faq;
+namespace Vvoleman\Core\Faq;
 
-use AnnaLou\Core\Domain\Faq\FaqList;
+use Vvoleman\Core\Domain\Faq\FaqList;
 
 /**
  * Ukládá se JSON (žádná PHP serializace), při čtení i zápisu prochází sanitizací.
  */
 final readonly class FaqRepository {
 
-	public const TERM_META          = 'annalou_faq';
-	public const PRODUCT_META       = '_annalou_faq';
-	public const HIDE_CATEGORY_META = '_annalou_faq_hide_category';
+	public const TERM_META          = 'vvoleman_core_faq';
+	public const PRODUCT_META       = '_vvoleman_core_faq';
+	public const HIDE_CATEGORY_META = '_vvoleman_core_faq_hide_category';
 
 	/** Povolené HTML v odpovědi. */
 	public const ANSWER_HTML = array(

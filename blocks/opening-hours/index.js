@@ -13,18 +13,18 @@ registerBlockType( metadata.name, {
 				controls={
 					<>
 						<SelectControl
-							label={ __( 'Vzhled', 'annalou-core' ) }
+							label={ __( 'Style', 'vvoleman-core' ) }
 							value={ attributes.layout }
 							options={ [
-								{ label: __( 'Řádky textu', 'annalou-core' ), value: 'lines' },
-								{ label: __( 'Tabulka', 'annalou-core' ), value: 'table' },
+								{ label: __( 'Text lines', 'vvoleman-core' ), value: 'lines' },
+								{ label: __( 'Table', 'vvoleman-core' ), value: 'table' },
 							] }
 							onChange={ ( layout ) => setAttributes( { layout } ) }
 							__nextHasNoMarginBottom
 							__next40pxDefaultSize
 						/>
 						<ToggleControl
-							label={ __( 'Zobrazit poznámku k objednání', 'annalou-core' ) }
+							label={ __( 'Show booking note', 'vvoleman-core' ) }
 							checked={ attributes.showNote }
 							onChange={ ( showNote ) => setAttributes( { showNote } ) }
 							__nextHasNoMarginBottom

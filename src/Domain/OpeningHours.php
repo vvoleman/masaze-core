@@ -2,12 +2,12 @@
 /**
  * Otevírací doba: neměnný seznam řádků.
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Domain;
+namespace Vvoleman\Core\Domain;
 
 use ArrayIterator;
 use Countable;

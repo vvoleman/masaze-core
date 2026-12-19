@@ -1,12 +1,12 @@
 {
 	"$schema": "https://schemas.wp.org/trunk/block.json",
 	"apiVersion": 3,
-	"name": "annalou/opening-hours",
-	"title": "Otevírací doba",
+	"name": "vvoleman-core/opening-hours",
+	"title": "Opening hours",
 	"category": "widgets",
 	"icon": "clock",
-	"description": "Otevírací doba z Nastavení → Údaje salonu.",
-	"textdomain": "annalou-core",
+	"description": "Opening hours from Settings → Site info.",
+	"textdomain": "vvoleman-core",
 	"attributes": {
 		"layout": { "type": "string", "enum": [ "lines", "table" ], "default": "lines" },
 		"showNote": { "type": "boolean", "default": false }

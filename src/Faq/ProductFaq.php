@@ -2,15 +2,15 @@
 /**
  * Časté dotazy k produktu: nejdřív vlastní, pak z jeho kategorií (a jejich nadřazených).
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Faq;
+namespace Vvoleman\Core\Faq;
 
-use AnnaLou\Core\Contracts\SiteInfoProvider;
-use AnnaLou\Core\Domain\Faq\FaqList;
+use Vvoleman\Core\Contracts\SiteInfoProvider;
+use Vvoleman\Core\Domain\Faq\FaqList;
 
 final readonly class ProductFaq {
 
@@ -56,7 +56,7 @@ final readonly class ProductFaq {
 	 */
 	private function placeholders(): array {
 		/** @var mixed $values */
-		$values = apply_filters( 'annalou_core_faq_placeholders', array( 'phone' => $this->site_info->current()->get( 'phone' ) ) );
+		$values = apply_filters( 'vvoleman_core_faq_placeholders', array( 'phone' => $this->site_info->current()->get( 'phone' ) ) );
 		return is_array( $values ) ? array_filter( array_map( 'strval', array_filter( $values, 'is_scalar' ) ), 'is_string', ARRAY_FILTER_USE_KEY ) : array();
 	}
 }

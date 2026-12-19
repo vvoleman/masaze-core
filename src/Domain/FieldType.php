@@ -2,12 +2,12 @@
 /**
  * Typ pole údajů salonu.
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Domain;
+namespace Vvoleman\Core\Domain;
 
 enum FieldType: string {
 

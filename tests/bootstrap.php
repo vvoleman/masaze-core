@@ -2,7 +2,7 @@
 /**
  * PHPUnit bootstrap: autoload a náhrady několika WP funkcí, aby doménové třídy šly testovat bez WordPressu.
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);

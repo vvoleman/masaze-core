@@ -2,12 +2,12 @@
 /**
  * Cena jedné varianty služby, např. „60 min“ za 1 000 Kč.
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Domain\Pricing;
+namespace Vvoleman\Core\Domain\Pricing;
 
 final readonly class Price {
 

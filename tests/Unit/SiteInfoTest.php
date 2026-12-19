@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Tests\Unit;
+namespace Vvoleman\Core\Tests\Unit;
 
-use AnnaLou\Core\Domain\OpeningHours;
-use AnnaLou\Core\Domain\SiteInfo;
+use Vvoleman\Core\Domain\OpeningHours;
+use Vvoleman\Core\Domain\SiteInfo;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 

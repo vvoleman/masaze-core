@@ -7,14 +7,14 @@ import './style.scss';
 // Ceny se čtou z variant produktu na serveru; v editoru stačí ukázka tvaru.
 function Edit() {
 	return (
-		<ul { ...useBlockProps( { className: 'annalou-prices' } ) }>
+		<ul { ...useBlockProps( { className: 'vc-prices' } ) }>
 			<li>
-				<span className="annalou-prices__label">{ __( '60 min', 'annalou-core' ) }</span>
-				<span className="annalou-prices__amount">{ __( '1 000 Kč', 'annalou-core' ) }</span>
+				<span className="vc-prices__label">{ __( '60 min', 'vvoleman-core' ) }</span>
+				<span className="vc-prices__amount">{ __( '$10', 'vvoleman-core' ) }</span>
 			</li>
 			<li>
-				<span className="annalou-prices__label">{ __( '90 min', 'annalou-core' ) }</span>
-				<span className="annalou-prices__amount">{ __( '1 500 Kč', 'annalou-core' ) }</span>
+				<span className="vc-prices__label">{ __( '90 min', 'vvoleman-core' ) }</span>
+				<span className="vc-prices__amount">{ __( '$15', 'vvoleman-core' ) }</span>
 			</li>
 		</ul>
 	);

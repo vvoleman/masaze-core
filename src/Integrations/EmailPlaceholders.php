@@ -2,18 +2,18 @@
 /**
  * Zástupné symboly v patičce e-mailů WooCommerce.
  *
- * @package AnnaLou\Core
+ * @package Vvoleman\Core
  */
 
 declare(strict_types=1);
 
-namespace AnnaLou\Core\Integrations;
+namespace Vvoleman\Core\Integrations;
 
-use AnnaLou\Core\Contracts\Hookable;
-use AnnaLou\Core\Contracts\SiteInfoProvider;
+use Vvoleman\Core\Contracts\Hookable;
+use Vvoleman\Core\Contracts\SiteInfoProvider;
 
 /**
- * {annalou_phone}, {annalou_email}, {annalou_address}, {annalou_hours}
+ * {vvoleman_core_phone}, {vvoleman_core_email}, {vvoleman_core_address}, {vvoleman_core_hours}
  * (WooCommerce → Nastavení → E-maily → Text v patičce).
  */
 final readonly class EmailPlaceholders implements Hookable {
@@ -32,10 +32,10 @@ final readonly class EmailPlaceholders implements Hookable {
 		return strtr(
 			is_string( $text ) ? $text : '',
 			array(
-				'{annalou_phone}'   => $info->raw( 'phone' ),
-				'{annalou_email}'   => $info->raw( 'email' ),
-				'{annalou_address}' => $info->address(),
-				'{annalou_hours}'   => $info->hours->summary( ', ' ),
+				'{vvoleman_core_phone}'   => $info->raw( 'phone' ),
+				'{vvoleman_core_email}'   => $info->raw( 'email' ),
+				'{vvoleman_core_address}' => $info->address(),
+				'{vvoleman_core_hours}'   => $info->hours->summary( ', ' ),
 			)
 		);
 	}
