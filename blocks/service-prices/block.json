@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "annalou/service-prices",
+	"title": "Ceny masáže podle délky",
+	"category": "woocommerce",
+	"icon": "money-alt",
+	"description": "Délky a ceny jedné masáže (variant produktu), např. 60 min 1 000 Kč. Patří do šablony produktu v kolekci produktů.",
+	"keywords": [ "cena", "délka", "varianty" ],
+	"textdomain": "annalou-core",
+	"usesContext": [ "postId", "postType" ],
+	"supports": { "html": false, "color": { "text": true }, "typography": { "fontSize": true }, "spacing": { "margin": true } },
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}

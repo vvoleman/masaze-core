@@ -9,6 +9,7 @@ declare(strict_types=1);
 
 namespace AnnaLou\Core;
 
+use AnnaLou\Core\Contracts\ServicePricesProvider;
 use AnnaLou\Core\Domain\SiteInfo;
 
 /**
@@ -16,4 +17,11 @@ use AnnaLou\Core\Domain\SiteInfo;
  */
 function site_info(): SiteInfo {
 	return Plugin::instance()->site_info->current();
+}
+
+/**
+ * Ceny masáží (z produktů WooCommerce).
+ */
+function service_prices(): ServicePricesProvider {
+	return Plugin::instance()->prices;
 }

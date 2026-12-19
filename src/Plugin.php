@@ -13,11 +13,13 @@ use AnnaLou\Core\Admin\SettingsPage;
 use AnnaLou\Core\Blocks\BindingsSource;
 use AnnaLou\Core\Blocks\BlockTypes;
 use AnnaLou\Core\Contracts\Hookable;
+use AnnaLou\Core\Contracts\ServicePricesProvider;
 use AnnaLou\Core\Contracts\SiteInfoProvider;
 use AnnaLou\Core\Domain\Sanitizer;
 use AnnaLou\Core\Domain\Schema;
 use AnnaLou\Core\Integrations\EmailPlaceholders;
 use AnnaLou\Core\Integrations\VouchersBridge;
+use AnnaLou\Core\Integrations\WooServicePrices;
 use AnnaLou\Core\Integrations\WooStoreAddress;
 use LogicException;
 
@@ -26,11 +28,13 @@ final class Plugin {
 	private static ?self $instance = null;
 
 	/**
-	 * @param SiteInfoProvider $site_info Zdroj údajů salonu.
-	 * @param list<Hookable>   $services  Služby napojené na hooky.
+	 * @param SiteInfoProvider      $site_info Zdroj údajů salonu.
+	 * @param ServicePricesProvider $prices    Ceny masáží (z produktů).
+	 * @param list<Hookable>        $services  Služby napojené na hooky.
 	 */
 	private function __construct(
 		public readonly SiteInfoProvider $site_info,
+		public readonly ServicePricesProvider $prices,
 		private readonly array $services,
 	) {}
 
@@ -50,6 +54,7 @@ final class Plugin {
 
 		self::$instance = new self(
 			$site_info,
+			new WooServicePrices(),
 			array(
 				new SettingsPage( $schema, $site_info, new Sanitizer( $schema ), plugin_basename( $file ) ),
 				new BindingsSource( $schema, $site_info, $version ),

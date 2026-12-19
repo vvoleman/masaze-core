@@ -1,6 +1,6 @@
 <?php
 /**
- * Registrace bloků pluginu z build/blocks (topbar, opening-hours, contact-card).
+ * Registrace bloků pluginu z build/blocks (údaje salonu a ceny masáží).
  *
  * @package AnnaLou\Core
  */
