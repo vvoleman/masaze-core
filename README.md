@@ -8,7 +8,7 @@ Co plugin dělá:
 - Bloky `annalou/topbar`, `annalou/opening-hours`, `annalou/contact-card`.
 - Ceny masáží z produktů WooCommerce (variabilní produkt = masáž, varianta = délka): blok `annalou/price-table` (ceník z kategorie produktů) a `annalou/service-prices` (délky a ceny jednoho produktu v šabloně produktu kolekce). Data čte `Integrations\WooServicePrices` za rozhraním `Contracts\ServicePricesProvider`, tabulku skládá `Domain\Pricing\PriceTable`.
 - WooCommerce: propsání adresy obchodu, zástupné symboly `{annalou_phone}`, `{annalou_email}`, `{annalou_address}`, `{annalou_hours}` v patičce e-mailů.
-- Filtr `annalou_vouchers/site_info` pro plugin poukazů.
+- Filtr `vvoleman_vouchers/site_info` pro plugin poukazů vvoleman-vouchers.
 
 Bez pluginu šablona funguje dál: bloky se nevykreslí a navázaná tlačítka mají statický text a odkaz z patternu.
 

@@ -24,7 +24,7 @@ final readonly class VouchersBridge implements Hookable {
 	) {}
 
 	public function register(): void {
-		add_filter( 'annalou_vouchers/site_info', $this->provide( ... ) );
+		add_filter( 'vvoleman_vouchers/site_info', $this->provide( ... ) );
 	}
 
 	/**
