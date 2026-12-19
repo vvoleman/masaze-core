@@ -10,6 +10,7 @@ declare(strict_types=1);
 namespace AnnaLou\Core;
 
 use AnnaLou\Core\Contracts\ServicePricesProvider;
+use AnnaLou\Core\Domain\Faq\FaqList;
 use AnnaLou\Core\Domain\SiteInfo;
 
 /**
@@ -24,4 +25,13 @@ function site_info(): SiteInfo {
  */
 function service_prices(): ServicePricesProvider {
 	return Plugin::instance()->prices;
+}
+
+/**
+ * Časté dotazy k produktu: vlastní a z jeho kategorií, se zástupnými značkami nahrazenými.
+ *
+ * @param int $product_id ID produktu.
+ */
+function product_faq( int $product_id ): FaqList {
+	return Plugin::instance()->faq->for_product( $product_id );
 }

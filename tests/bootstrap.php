@@ -28,3 +28,12 @@ function esc_url_raw( string $url, array $protocols ): string {
 	$scheme = (string) parse_url( $url, PHP_URL_SCHEME );
 	return in_array( $scheme, $protocols, true ) ? $url : '';
 }
+
+/**
+ * Zjednodušené wp_kses: ponechá jen povolené značky (atributy neřeší).
+ *
+ * @param array<string, array<string, bool>> $allowed Povolené značky.
+ */
+function wp_kses( string $content, array $allowed ): string {
+	return strip_tags( $content, array_keys( $allowed ) );
+}
