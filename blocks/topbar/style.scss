@@ -1,0 +1,40 @@
+.annalou-topbar {
+	background: var(--wp--preset--color--dark);
+	color: rgba(255, 255, 255, 0.75);
+	font-size: 13px;
+	line-height: 1.6;
+
+	&__inner {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		gap: 4px 12px;
+		box-sizing: border-box;
+		max-width: calc(var(--wp--style--global--wide-size) + 64px);
+		margin: 0 auto;
+		padding: 8px 32px;
+	}
+
+	a {
+		color: var(--wp--preset--color--white);
+		font-weight: 600;
+		text-decoration: none;
+
+		&:hover,
+		&:focus-visible {
+			text-decoration: underline;
+		}
+	}
+
+	&__note {
+		color: var(--wp--preset--color--pink);
+		font-weight: 600;
+	}
+
+	@media (max-width: 760px) {
+		&__inner {
+			flex-direction: column;
+			padding: 8px 20px;
+		}
+	}
+}

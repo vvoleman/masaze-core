@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "annalou/opening-hours",
+	"title": "Otevírací doba",
+	"category": "widgets",
+	"icon": "clock",
+	"description": "Otevírací doba z Nastavení → Údaje salonu.",
+	"textdomain": "annalou-core",
+	"attributes": {
+		"layout": { "type": "string", "enum": [ "lines", "table" ], "default": "lines" },
+		"showNote": { "type": "boolean", "default": false }
+	},
+	"supports": { "html": false, "color": { "text": true, "link": true }, "typography": { "fontSize": true }, "spacing": { "margin": true } },
+	"editorScript": "file:./index.js",
+	"render": "file:./render.php"
+}

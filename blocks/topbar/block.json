@@ -1,0 +1,14 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "annalou/topbar",
+	"title": "Horní lišta s kontakty",
+	"category": "widgets",
+	"icon": "phone",
+	"description": "Tenký tmavý pruh: adresa, otevírací doba, telefon a poznámka k objednání. Údaje se berou z Nastavení → Údaje salonu.",
+	"textdomain": "annalou-core",
+	"supports": { "html": false, "align": [ "full" ], "reusable": false },
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}

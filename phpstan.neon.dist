@@ -1,0 +1,10 @@
+parameters:
+	level: 8
+	paths:
+		- annalou-core.php
+		- src
+		- blocks
+	excludePaths:
+		- blocks/*/index.js
+	scanFiles:
+		- vendor/php-stubs/woocommerce-stubs/woocommerce-stubs.php

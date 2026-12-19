@@ -1,0 +1,77 @@
+.annalou-contact {
+	&.is-layout-compact {
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+
+		p {
+			margin: 0;
+		}
+	}
+
+	&__phone a {
+		color: inherit;
+		font-family: var(--wp--preset--font-family--heading);
+		font-size: 22px;
+		font-weight: 600;
+		text-decoration: none;
+	}
+
+	&.is-layout-detailed {
+		display: flex;
+		flex-direction: column;
+		gap: 28px;
+
+		p {
+			margin: 6px 0 0;
+		}
+	}
+
+	&__lead {
+		color: var(--wp--preset--color--dark);
+		font-size: 20px;
+		line-height: 30px;
+	}
+
+	&__muted {
+		color: var(--wp--preset--color--muted);
+	}
+
+	&__phone-big {
+		color: var(--wp--preset--color--dark);
+		font-family: var(--wp--preset--font-family--heading);
+		font-size: 26px;
+		font-weight: 600;
+		line-height: 1.6;
+		text-decoration: none;
+	}
+
+	&__hours {
+		margin-top: 8px;
+		border-collapse: collapse;
+
+		th {
+			padding: 4px 32px 4px 0;
+			font-weight: 400;
+			text-align: left;
+		}
+
+		td {
+			color: var(--wp--preset--color--dark);
+			font-weight: 600;
+		}
+	}
+
+	&__actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 14px;
+	}
+
+	&__operator {
+		padding-top: 18px;
+		border-top: 1px solid var(--wp--preset--color--line);
+		color: var(--wp--preset--color--muted);
+		font-size: 14px;
+	}
+}

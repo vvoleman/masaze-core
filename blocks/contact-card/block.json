@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "annalou/contact-card",
+	"title": "Kontaktní údaje",
+	"category": "widgets",
+	"icon": "location",
+	"description": "Adresa, telefon a e-mail z Nastavení → Údaje salonu. Kompaktně do patičky, nebo podrobně na stránku Kontakt.",
+	"textdomain": "annalou-core",
+	"attributes": {
+		"layout": { "type": "string", "enum": [ "compact", "detailed" ], "default": "compact" }
+	},
+	"supports": { "html": false, "color": { "text": true, "link": true }, "spacing": { "margin": true } },
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}
